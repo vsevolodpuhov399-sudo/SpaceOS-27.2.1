@@ -1,2 +1,2 @@
-# SpaceOS-27.2.1
+# SpaceOS
 MacOS для Windows 11
