@@ -1,4 +1,4 @@
-# SpaceOS
+## SpaceOS
 MacOS для Windows 11
 
 SpaceOS работает поверх Windows (с тем же ядром, драйверами и приложениями) и заменяет всё, что вы видите и трогаете: строку меню, Dock, Finder, Spotlight, Центр управления, Центр уведомлений, Mission Control, Launchpad, заголовки окон и набор встроенных приложений. Выберите новый внешний вид macOS 27 Golden Gate , внешний вид macOS Tahoe с Liquid Glass, внешний вид macOS Sequoia или классический внешний вид Mac OS X Leopard (2007) Aqua.
@@ -11,7 +11,7 @@ SpaceOS работает поверх Windows (с тем же ядром, дра
 
 
 
-**macOS 27 Golden Gate (новая версия)**
+# macOS 27 Golden Gate (новая версия)
 Новый дизайн, соответствующий скриншотам macOS 27 от Apple: матовое покрытие Liquid Glass на окнах, в меню и Dock, унифицированные панели инструментов, значки macOS 27 и обои с изображением Золотых Ворот.
 
 <img width="298" height="512" alt="Снимок экрана 2026-12-13 в 11 58 56" src="https://github.com/user-attachments/assets/a0fee840-087a-4446-ad1b-ce69c525c963" />
@@ -21,7 +21,7 @@ SpaceOS работает поверх Windows (с тем же ядром, дра
 <img width="645" height="207" alt="Снимок экрана 2026-12-13 в 11 59 21" src="https://github.com/user-attachments/assets/85d1dc54-6f9b-483c-bf0f-670bda3eba14" />
 <img width="701" height="347" alt="Снимок экрана 2026-12-13 в 11 59 27" src="https://github.com/user-attachments/assets/d306347c-609c-4c53-b9f0-2d87898daa97" />
 
-**Liquid Glass**
+# Liquid Glass
 <img width="810" height="243" alt="image" src="https://github.com/user-attachments/assets/85dfeee3-1797-4932-9146-c20e324a9c18" />
 
 
