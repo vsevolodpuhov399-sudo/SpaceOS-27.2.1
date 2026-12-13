@@ -11,7 +11,7 @@ SpaceOS работает поверх Windows (с тем же ядром, дра
 
 
 
-# macOS 27 Golden Gate (новая версия)
+# macOS 27 Golden Gate 
 Новый дизайн, соответствующий скриншотам macOS 27 от Apple: матовое покрытие Liquid Glass на окнах, в меню и Dock, унифицированные панели инструментов, значки macOS 27 и обои с изображением Золотых Ворот.
 
 <img width="298" height="512" alt="Снимок экрана 2026-12-13 в 11 58 56" src="https://github.com/user-attachments/assets/a0fee840-087a-4446-ad1b-ce69c525c963" />
