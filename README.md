@@ -1,6 +1,9 @@
 # SpaceOS
 MacOS для Windows 11
 
+SpaceOS работает поверх Windows (с тем же ядром, драйверами и приложениями) и заменяет всё, что вы видите и трогаете: строку меню, Dock, Finder, Spotlight, Центр управления, Центр уведомлений, Mission Control, Launchpad, заголовки окон и набор встроенных приложений. Выберите новый внешний вид macOS 27 Golden Gate , внешний вид macOS Tahoe с Liquid Glass, внешний вид macOS Sequoia или классический внешний вид Mac OS X Leopard (2007) Aqua.
+
+Всё написано на Rust (Win32, Direct2D, DirectComposition).
 
 
 
@@ -15,7 +18,10 @@ MacOS для Windows 11
 <img width="1919" height="1079" alt="Снимок экрана 2026-12-13 в 11 59 04" src="https://github.com/user-attachments/assets/43be900e-ffb4-42f3-965a-9bf940423ad0" />
 <img width="1326" height="315" alt="Снимок экрана 2026-12-13 в 11 59 11" src="https://github.com/user-attachments/assets/e46e4243-dbc3-4e8f-9928-2a3cf455fdff" />
 <img width="379" height="406" alt="Снимок экрана 2026-12-13 в 11 59 15" src="https://github.com/user-attachments/assets/e179bd94-d634-49ed-b374-278baebe1d66" />
-<img width="701" height="347" alt="Снимок экрана 2026-12-13 в 11 59 27" src="https://github.com/user-attachments/assets/d306347c-609c-4c53-b9f0-2d87898daa97" />
 <img width="645" height="207" alt="Снимок экрана 2026-12-13 в 11 59 21" src="https://github.com/user-attachments/assets/85d1dc54-6f9b-483c-bf0f-670bda3eba14" />
+<img width="701" height="347" alt="Снимок экрана 2026-12-13 в 11 59 27" src="https://github.com/user-attachments/assets/d306347c-609c-4c53-b9f0-2d87898daa97" />
+
+**Liquid Glass**
+<img width="810" height="243" alt="image" src="https://github.com/user-attachments/assets/85dfeee3-1797-4932-9146-c20e324a9c18" />
 
 
